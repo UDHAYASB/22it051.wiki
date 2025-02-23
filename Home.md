@@ -7,3 +7,6 @@ Step-3 git init
 ![image](https://github.com/user-attachments/assets/2693b4df-0e62-4f16-baac-e955dbffdaf7)
 Step-4 Text document
 ![image](https://github.com/user-attachments/assets/e628213e-fe06-45ea-9d06-82b8629cb529)
+Step-5 git user name and email
+![image](https://github.com/user-attachments/assets/5248ab45-614c-42a2-89c8-9094e5d5a3f0)
+
