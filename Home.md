@@ -9,4 +9,6 @@ Step-4 Text document
 ![image](https://github.com/user-attachments/assets/e628213e-fe06-45ea-9d06-82b8629cb529)
 Step-5 git user name and email
 ![image](https://github.com/user-attachments/assets/5248ab45-614c-42a2-89c8-9094e5d5a3f0)
+Step-6 added txt file
+![image](https://github.com/user-attachments/assets/0a1f83e0-5253-4dfc-83ee-72fe245af096)
 
