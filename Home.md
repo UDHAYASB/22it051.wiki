@@ -5,3 +5,5 @@ step-2 docker install
 ![image](https://github.com/user-attachments/assets/7d13b291-728a-41ac-a724-48b5f5699bfb)
 Step-3 git init
 ![image](https://github.com/user-attachments/assets/2693b4df-0e62-4f16-baac-e955dbffdaf7)
+Step-4 Text document
+![image](https://github.com/user-attachments/assets/e628213e-fe06-45ea-9d06-82b8629cb529)
