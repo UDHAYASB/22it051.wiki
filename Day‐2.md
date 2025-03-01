@@ -26,6 +26,9 @@ Step-13 docker pull getting -started
 ![image](https://github.com/user-attachments/assets/b54dd894-9835-432b-a98e-3467aa4fefa1)
 Step-14 docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/6000a663-3311-4a27-af67-4d37cf34b118)
+Step-15 docker run docker/getting-started ls
+![image](https://github.com/user-attachments/assets/96992ee5-1fcd-4c3a-a89b-429844a071a2)
+
 
 
 
