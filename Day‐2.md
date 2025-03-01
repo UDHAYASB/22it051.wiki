@@ -6,3 +6,6 @@ Step-3 docker version
 ![image](https://github.com/user-attachments/assets/ffa8b99a-1e6f-4bdf-ab9b-b2efc9c6ad08)
 Step-4 docker error 
 ![image](https://github.com/user-attachments/assets/f73cbfde-1be5-4784-8d29-880282d853c7)
+Step-5 docker hello world
+![image](https://github.com/user-attachments/assets/670bb042-ef9f-4b1b-8dd6-0d2681cfd7c7)
+
