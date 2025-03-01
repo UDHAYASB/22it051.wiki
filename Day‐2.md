@@ -22,6 +22,9 @@ Step-11 docker rm count id
 ![image](https://github.com/user-attachments/assets/00325ae5-d0c3-4c53-924f-be02a962d2bd)
 Step-12 docker getting-started
 ![image](https://github.com/user-attachments/assets/28ae38cb-f3ea-4a89-98d1-8eea4acfa825)
+Step-13 docker pull getting -started
+![image](https://github.com/user-attachments/assets/b54dd894-9835-432b-a98e-3467aa4fefa1)
+
 
 
 
