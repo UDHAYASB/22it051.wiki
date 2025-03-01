@@ -10,5 +10,7 @@ Step-5 docker hello world
 ![image](https://github.com/user-attachments/assets/670bb042-ef9f-4b1b-8dd6-0d2681cfd7c7)
 Step-6 docker rmi delete
 ![image](https://github.com/user-attachments/assets/02066dc7-2390-4c6a-b7f2-e9f8dbf97e13)
+Step-7 docker run hello world
+![image](https://github.com/user-attachments/assets/1eb09e62-a65e-400f-84da-490ee9ab23bf)
 
 
