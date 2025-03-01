@@ -34,6 +34,9 @@
 ![image](https://github.com/user-attachments/assets/fb93f6f7-dcb9-4587-aab2-a8888837bcf1)
 step-18 docker login
 ![image](https://github.com/user-attachments/assets/20d87df6-6bdd-4a20-8342-74b5351936d3)
+step-19 running hello world
+![image](https://github.com/user-attachments/assets/f50b41f1-056d-4e10-a838-660149ec8b58)
+
 
 
 
