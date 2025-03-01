@@ -14,6 +14,11 @@ Step-7 docker run hello world
 ![image](https://github.com/user-attachments/assets/1eb09e62-a65e-400f-84da-490ee9ab23bf)
 Step-8 docker container ls
 ![image](https://github.com/user-attachments/assets/a1bb1f82-588e-40ee-a970-ab8df402ecc0)
+Step-9 docker ps
+![image](https://github.com/user-attachments/assets/4372b58a-9679-4886-aa24-b15addcdfffb)
+Step-10 docker ps -a
+![image](https://github.com/user-attachments/assets/45846fc2-7ede-49eb-bb0c-c98a35cde9fc)
+
 
 
 
