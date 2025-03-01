@@ -12,5 +12,8 @@ Step-6 docker rmi delete
 ![image](https://github.com/user-attachments/assets/02066dc7-2390-4c6a-b7f2-e9f8dbf97e13)
 Step-7 docker run hello world
 ![image](https://github.com/user-attachments/assets/1eb09e62-a65e-400f-84da-490ee9ab23bf)
+Step-8 docker container ls
+![image](https://github.com/user-attachments/assets/a1bb1f82-588e-40ee-a970-ab8df402ecc0)
+
 
 
