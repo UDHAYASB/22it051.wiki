@@ -4,3 +4,5 @@ Step-2 docker login
 ![image](https://github.com/user-attachments/assets/e334768a-86ba-4f6b-8c13-b19d123d66fb)
 Step-3 docker version
 ![image](https://github.com/user-attachments/assets/ffa8b99a-1e6f-4bdf-ab9b-b2efc9c6ad08)
+Step-4 docker error 
+![image](https://github.com/user-attachments/assets/d9d7cd13-1e2b-4a63-b6aa-73a978591050)
