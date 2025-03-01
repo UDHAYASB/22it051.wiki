@@ -32,12 +32,15 @@
 ![image](https://github.com/user-attachments/assets/8c13138a-a14d-4228-af2c-ccb969afe09b)
 ### step-17 localhost:51
 ![image](https://github.com/user-attachments/assets/fb93f6f7-dcb9-4587-aab2-a8888837bcf1)
-step-18 docker login
+### step-18 docker login
 ![image](https://github.com/user-attachments/assets/20d87df6-6bdd-4a20-8342-74b5351936d3)
-step-19 running hello world
+### step-19 running hello world
 ![image](https://github.com/user-attachments/assets/f50b41f1-056d-4e10-a838-660149ec8b58)
-step-20 Hello world
+### step-20 Hello world
 ![image](https://github.com/user-attachments/assets/d9809190-475f-4c1b-be76-6a8ad9428f9a)
+step-21 details
+![image](https://github.com/user-attachments/assets/1c87e824-0b87-42da-b13b-bcc0ec61c3c5)
+
 
 
 
