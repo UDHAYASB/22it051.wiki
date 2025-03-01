@@ -1,0 +1,6 @@
+Step-1 docker
+![image](https://github.com/user-attachments/assets/334ea917-3507-4005-b3f6-c5d51f1711ff)
+Step-2 docker login
+![image](https://github.com/user-attachments/assets/e334768a-86ba-4f6b-8c13-b19d123d66fb)
+Step-3 docker version
+![image](https://github.com/user-attachments/assets/ffa8b99a-1e6f-4bdf-ab9b-b2efc9c6ad08)
